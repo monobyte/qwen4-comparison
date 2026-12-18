@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qwen4-35B-A3B on a single DGX Spark: recipe comparison</title>
+<meta name="description" content="Six Qwen4-35B-A3B recipes for a single DGX Spark / GX10, compared on speed, coding tasks and three apps each built by the Pi agent, with every screenshot.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <b>Qwen4-35B-A3B <span class="brand-sep">/</span> recipe comparison</b>
+    <span id="brand-sub">Speed, coding tasks and app builds on one DGX Spark</span>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="Views"></nav>
+  <div class="topmeta" id="topmeta"></div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="side-head"><h2>Recipes</h2><span class="pill" id="recipe-count">6</span></div>
+    <div class="side-scroll" id="recipe-list"></div>
+    <div class="side-help">
+      <b>Keys:</b> <kbd>←</kbd>/<kbd>→</kbd> browse · <kbd>1</kbd>–<kbd>6</kbd> recipe · <kbd>Esc</kbd> close
+    </div>
+  </aside>
+  <main class="main" id="main"><p class="empty">Loading…</p></main>
+</div>
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true"></div>
+<noscript><p class="empty">This comparison needs JavaScript.</p></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>
